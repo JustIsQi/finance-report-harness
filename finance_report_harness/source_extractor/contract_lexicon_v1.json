@@ -1,0 +1,859 @@
+{
+  "lexicon_version": "contract-lexicon-v1.1",
+  "description": "Versioned, domain-general closed lexicons for extraction-contract-v1.1. Zero issuer, ticker, or single-industry case terms.",
+  "summary_exact_terms": [
+    "合计",
+    "合計",
+    "小计",
+    "小計",
+    "总计",
+    "總計",
+    "汇总",
+    "匯總",
+    "total",
+    "totals",
+    "subtotal",
+    "sub-total",
+    "subtotals",
+    "sub-totals",
+    "grand total",
+    "grand totals",
+    "consolidated total",
+    "consolidated totals"
+  ],
+  "aggregate_share_types": [
+    "合计",
+    "合計",
+    "总计",
+    "總計",
+    "total",
+    "totals",
+    "all"
+  ],
+  "non_nature_shareholder_placeholders": [
+    "好倉",
+    "好仓",
+    "淡倉",
+    "淡仓",
+    "long position",
+    "short position",
+    "long",
+    "short",
+    "-",
+    "–",
+    "—",
+    "n/a",
+    "不适用",
+    "不適用",
+    "无",
+    "無"
+  ],
+  "corporate_keywords": [
+    "公司",
+    "集团",
+    "集團",
+    "企业",
+    "企業",
+    "银行",
+    "銀行",
+    "基金",
+    "合伙",
+    "合夥",
+    "有限",
+    "控股",
+    "委员会",
+    "委員會",
+    "政府",
+    "信托",
+    "信託",
+    "理事会",
+    "理事會",
+    "corporation",
+    "incorporated",
+    "inc.",
+    "limited",
+    "ltd.",
+    "plc",
+    "corp.",
+    "llc",
+    "l.p."
+  ],
+  "person_en_titles": [
+    "mr",
+    "mrs",
+    "ms",
+    "miss",
+    "dr",
+    "prof"
+  ],
+  "person_en_honors": [
+    "JP",
+    "BBS",
+    "GBS",
+    "SBS",
+    "MBE",
+    "MH"
+  ],
+  "person_zh_honorifics": [
+    "先生",
+    "女士",
+    "博士",
+    "教授",
+    "院士"
+  ],
+  "monetary_currency_tokens": [
+    "rmb",
+    "cny",
+    "usd",
+    "hkd",
+    "eur",
+    "gbp",
+    "jpy",
+    "cad",
+    "aud",
+    "$",
+    "€",
+    "£",
+    "¥",
+    "￥",
+    "元",
+    "港元",
+    "港币",
+    "港幣",
+    "美元",
+    "人民币",
+    "人民幣"
+  ],
+  "non_capacity_working_capital_terms": [
+    "补充流动资金",
+    "補充流動資金",
+    "永久补充流动资金",
+    "永久補充流動資金",
+    "补充营运资金",
+    "補充營運資金",
+    "补充流动资金及一般公司用途",
+    "補充流動資金及一般公司用途",
+    "补充营运资金及一般公司用途",
+    "補充營運資金及一般公司用途",
+    "一般公司用途",
+    "一般企业用途",
+    "一般企業用途",
+    "偿还银行贷款",
+    "償還銀行貸款",
+    "偿还借款",
+    "償還借款",
+    "偿还债务",
+    "償還債務",
+    "working capital",
+    "general corporate purposes",
+    "working capital and general corporate purposes",
+    "repayment of bank loans",
+    "repayment of loans",
+    "repayment of borrowings",
+    "repayment of debt"
+  ],
+  "tx_category_agreement_suffixes": [
+    "框架协议",
+    "框架協議",
+    "补充协议",
+    "補充協議",
+    "总协议",
+    "總協議",
+    "协议",
+    "協議",
+    "合同"
+  ],
+  "product_metric_suffixes": [
+    "总销量",
+    "總銷量",
+    "销售量",
+    "銷售量",
+    "销量",
+    "銷量",
+    "总产量",
+    "總產量",
+    "生产量",
+    "生產量",
+    "产量",
+    "產量",
+    "设计产能",
+    "設計產能",
+    "实际产能",
+    "實際產能",
+    "总产能",
+    "總產能",
+    "产能",
+    "產能",
+    "库存量",
+    "庫存量"
+  ],
+  "source_scope_version": "source-scope-v2.1",
+  "source_scope": {
+    "primary_statements": {
+      "income_statement": {
+        "zh_hans": [
+          "利润表",
+          "合并利润表",
+          "母公司利润表",
+          "损益表",
+          "合并损益表",
+          "全面收益表",
+          "合并全面收益表",
+          "综合收益表",
+          "合并综合收益表"
+        ],
+        "zh_hant": [
+          "利潤表",
+          "合併利潤表",
+          "母公司利潤表",
+          "損益表",
+          "合併損益表",
+          "全面收益表",
+          "合併全面收益表",
+          "綜合收益表",
+          "合併綜合收益表",
+          "綜合損益表",
+          "合併綜合損益表"
+        ],
+        "en": [
+          "Statements of Operations",
+          "Consolidated Statements of Operations",
+          "Statements of Income",
+          "Consolidated Statements of Income",
+          "Income Statements",
+          "Consolidated Income Statements",
+          "Statements of Earnings",
+          "Consolidated Statements of Earnings",
+          "Statements of Profit or Loss",
+          "Consolidated Statements of Profit or Loss",
+          "Statements of Comprehensive Income",
+          "Consolidated Statements of Comprehensive Income"
+        ]
+      },
+      "balance_sheet": {
+        "zh_hans": [
+          "资产负债表",
+          "合并资产负债表",
+          "母公司资产负债表",
+          "财务状况表",
+          "合并财务状况表"
+        ],
+        "zh_hant": [
+          "資產負債表",
+          "合併資產負債表",
+          "母公司資產負債表",
+          "財務狀況表",
+          "合併財務狀況表"
+        ],
+        "en": [
+          "Balance Sheets",
+          "Consolidated Balance Sheets",
+          "Statements of Financial Position",
+          "Consolidated Statements of Financial Position"
+        ]
+      },
+      "cash_flow_statement": {
+        "zh_hans": [
+          "现金流量表",
+          "合并现金流量表",
+          "母公司现金流量表"
+        ],
+        "zh_hant": [
+          "現金流量表",
+          "合併現金流量表",
+          "母公司現金流量表"
+        ],
+        "en": [
+          "Statements of Cash Flows",
+          "Consolidated Statements of Cash Flows",
+          "Cash Flow Statements",
+          "Consolidated Cash Flow Statements"
+        ]
+      },
+      "equity_statement": {
+        "zh_hans": [
+          "所有者权益变动表",
+          "合并所有者权益变动表",
+          "股东权益变动表",
+          "合并股东权益变动表"
+        ],
+        "zh_hant": [
+          "所有者權益變動表",
+          "合併所有者權益變動表",
+          "股東權益變動表",
+          "合併股東權益變動表",
+          "權益變動表",
+          "合併權益變動表"
+        ],
+        "en": [
+          "Statements of Stockholders' Equity",
+          "Consolidated Statements of Stockholders' Equity",
+          "Statements of Shareholders' Equity",
+          "Consolidated Statements of Shareholders' Equity",
+          "Statements of Changes in Equity",
+          "Consolidated Statements of Changes in Equity"
+        ]
+      },
+      "parent_markers": {
+        "zh_hans": [
+          "母公司利润表",
+          "母公司资产负债表",
+          "母公司现金流量表",
+          "母公司所有者权益变动表",
+          "母公司股东权益变动表",
+          "母公司财务报表项目注释"
+        ],
+        "zh_hant": [
+          "母公司利潤表",
+          "母公司資產負債表",
+          "母公司現金流量表",
+          "母公司所有者權益變動表",
+          "母公司股東權益變動表",
+          "母公司財務報表項目注釋"
+        ],
+        "en": [
+          "Parent Company Income Statement",
+          "Parent Company Balance Sheet",
+          "Parent Company Cash Flow Statement",
+          "Parent Company Statements of Operations"
+        ]
+      },
+      "reference_markers": {
+        "zh_hans": [
+          "财务报表附注",
+          "合并财务报表项目注释",
+          "参见",
+          "详见"
+        ],
+        "zh_hant": [
+          "財務報表附註",
+          "合併財務報表項目注釋",
+          "參見",
+          "詳見"
+        ],
+        "en": [
+          "Notes to Consolidated Financial Statements",
+          "Notes to Financial Statements",
+          "as reported in",
+          "as presented on",
+          "reconciled to"
+        ]
+      }
+    },
+    "statement_repeats": {
+      "financial_summary": {
+        "zh_hans": [
+          "主要会计数据和财务指标",
+          "近三年主要会计数据和财务指标",
+          "主要财务指标",
+          "财务摘要",
+          "财务概要",
+          "非经常性损益",
+          "现金流量表补充资料"
+        ],
+        "zh_hant": [
+          "主要會計數據和財務指標",
+          "主要財務指標",
+          "財務摘要",
+          "財務概要",
+          "財務亮點",
+          "非經常性損益",
+          "現金流量表補充資料"
+        ],
+        "en": [
+          "Financial Highlights",
+          "Selected Financial Data",
+          "Financial Summary",
+          "Five-Year Summary"
+        ]
+      },
+      "mixed_summary": [
+        "会计数据和业务数据摘要",
+        "會計數據和業務數據摘要",
+        "财务报表相关科目变动分析表",
+        "財務報表相關科目變動分析表",
+        "主要選定財務、產量",
+        "summary operating results",
+        "consolidated operating results"
+      ],
+      "strict_restatement_headings": [
+        "利润表主要项目分析",
+        "利潤表主要項目分析",
+        "合并利润表主要项目分析",
+        "合併利潤表主要項目分析",
+        "损益表主要项目分析",
+        "損益表主要項目分析",
+        "利润表项目变动分析",
+        "利潤表項目變動分析",
+        "利润表科目变动分析",
+        "利潤表科目變動分析",
+        "收益表分析",
+        "income statement analysis",
+        "by line item in consolidated statements of",
+        "by line item in statements of",
+        "discussion of consolidated statements of",
+        "discussion of statements of"
+      ],
+      "broad_operations_wrappers": [
+        "results of operations",
+        "经营成果分析",
+        "經營成果分析"
+      ],
+      "financial_industry_keywords": [
+        "银行",
+        "銀行",
+        "证券",
+        "證券",
+        "保险",
+        "保險",
+        "非银金融",
+        "bank",
+        "insur",
+        "brokerage",
+        "lending",
+        "investment management",
+        "financial"
+      ],
+      "financial_issuer_legal_suffixes": {
+        "zh": [
+          "银行股份有限公司",
+          "银行有限公司",
+          "銀行股份有限公司",
+          "銀行有限公司",
+          "证券股份有限公司",
+          "证券有限公司",
+          "證券股份有限公司",
+          "證券有限公司",
+          "保险股份有限公司",
+          "保险有限公司",
+          "保險股份有限公司",
+          "保險有限公司",
+          "信托有限公司",
+          "信託有限公司",
+          "期货有限公司",
+          "期貨有限公司"
+        ],
+        "en_positive_tokens": [
+          "Bancorp",
+          "Bancshares",
+          "Bank",
+          "Insurance",
+          "Assurance"
+        ],
+        "en_negative_prefix_guard": [
+          "Data",
+          "Food",
+          "Blood",
+          "Seed",
+          "Power",
+          "Memory",
+          "Filter",
+          "Cloud",
+          "Gene",
+          "Bio",
+          "Info",
+          "Software",
+          "Technology"
+        ],
+        "en_negative_suffix_guard": [
+          "Technology",
+          "Technologies",
+          "Systems",
+          "Software",
+          "Energy",
+          "Devices",
+          "Media",
+          "Solutions"
+        ]
+      },
+      "financial_statement_line_rows": {
+        "zh_hans": [
+          "利息收入",
+          "利息净收入",
+          "手续费及佣金收入",
+          "手续费及佣金净收入",
+          "投资收益",
+          "净交易收益",
+          "已赚保费",
+          "股息收入",
+          "其他业务收入",
+          "保险服务收入"
+        ],
+        "zh_hant": [
+          "利息收入",
+          "利息淨收入",
+          "手續費及佣金收入",
+          "手續費及佣金淨收入",
+          "投資收益",
+          "淨交易收益",
+          "已賺保費",
+          "股息收入",
+          "其他業務收入",
+          "保險服務收入"
+        ],
+        "en": [
+          "Interest income",
+          "Net interest income",
+          "Fee and commission income",
+          "Investment income",
+          "Net investment income",
+          "Net realized investment gains",
+          "Net realized investment losses",
+          "Net trading income",
+          "Premiums earned",
+          "Net premiums earned",
+          "Financing revenue"
+        ]
+      },
+      "finer_business_breakdown_markers": {
+        "zh_hans": [
+          "分产品",
+          "分行业",
+          "分地区",
+          "分销售模式",
+          "主营业务构成",
+          "主营业务分产品",
+          "主营业务分行业",
+          "主营业务分地区",
+          "收入与成本",
+          "营业成本构成",
+          "成本分析表",
+          "按业务",
+          "按险种"
+        ],
+        "zh_hant": [
+          "分產品",
+          "分行業",
+          "分地區",
+          "分銷售模式",
+          "主營業務構成",
+          "主營業務分產品",
+          "主營業務分行業",
+          "主營業務分地區",
+          "收入與成本",
+          "營業成本構成",
+          "成本分析表",
+          "按業務",
+          "按險種"
+        ],
+        "en": [
+          "by product",
+          "by business",
+          "by line of business",
+          "by type of service",
+          "by region",
+          "by asset",
+          "cost of revenues and gross margin",
+          "cost of revenue and gross margin"
+        ]
+      }
+    },
+    "excluded_notes_and_sections": {
+      "audit_and_accounting": [
+        "审计报告",
+        "審計報告",
+        "核数师报告",
+        "核數師報告",
+        "重要会计政策",
+        "重要會計政策",
+        "重要会计估计",
+        "重要會計估計",
+        "税项",
+        "稅項",
+        "所得税",
+        "递延税款",
+        "遞延稅項",
+        "Independent Auditor Report",
+        "Accounting Policies",
+        "Income Taxes"
+      ],
+      "general_balance_sheet_notes": [
+        "货币资金",
+        "貨幣資金",
+        "应收账款",
+        "應收帳款",
+        "应付账款",
+        "應付帳款",
+        "固定资产清理",
+        "固定資產清理",
+        "存货",
+        "存貨",
+        "商誉",
+        "商譽",
+        "无形资产",
+        "無形資產",
+        "或有事项",
+        "或有事項",
+        "资产负债表日后事项",
+        "資產負債表日後事項",
+        "Receivables",
+        "Inventories",
+        "Goodwill",
+        "Leases",
+        "Property, Plant and Equipment",
+        "Commitments and Contingencies",
+        "Subsequent Events"
+      ],
+      "general_income_expense_notes": [
+        "销售费用",
+        "銷售費用",
+        "管理费用",
+        "管理費用",
+        "财务费用",
+        "財務費用",
+        "投资收益",
+        "投資收益",
+        "其他收益",
+        "公允价值变动收益",
+        "公允價值變動收益",
+        "信用减值损失",
+        "信用減值損失",
+        "资产处置收益",
+        "資產處置收益",
+        "政府补助",
+        "政府補助",
+        "Fair Value",
+        "Stock-Based Compensation",
+        "Investment Income",
+        "Investment Gains (Losses)"
+      ],
+      "other_accounting_notes": [
+        "股份支付",
+        "以股份付款",
+        "衍生金融工具",
+        "減值規定之金融工具",
+        "Share-Based Payment",
+        "Expected Credit Loss",
+        "Derivatives"
+      ],
+      "capital_operations": [
+        "资本运作",
+        "資本運作",
+        "利润分配",
+        "利潤分配",
+        "可转债",
+        "可轉債",
+        "股权激励",
+        "股權激勵",
+        "限售股份变动",
+        "限售股份變動",
+        "资产构成重大变动",
+        "資產構成重大變動",
+        "募集资金专项核查",
+        "募集資金專項核查"
+      ],
+      "governance_and_compliance": [
+        "企业管治报告",
+        "企業管治報告",
+        "公司治理报告",
+        "公司治理報告",
+        "内部控制",
+        "Corporate Governance Report",
+        "Controls and Procedures",
+        "Item 5",
+        "Item 7A",
+        "Item 9A",
+        "Item 10",
+        "Item 11",
+        "Item 12",
+        "Item 13",
+        "Item 14"
+      ],
+      "esg_and_social": [
+        "环境与社会责任",
+        "環境與社會責任",
+        "社会责任",
+        "社會責任",
+        "ESG",
+        "Sustainability"
+      ],
+      "appendices": [
+        "备查文件",
+        "签字页",
+        "簽字頁",
+        "Signatures"
+      ],
+      "glossary_reference": [
+        "释义",
+        "釋義",
+        "定义",
+        "定義",
+        "Glossary",
+        "Definitions"
+      ],
+      "sec_exhibit_rules": {
+        "subsidiary_exhibit": [
+          ["10-K", "21"],
+          ["10-K", "21.1"],
+          ["20-F", "8"],
+          ["20-F", "8.1"]
+        ],
+        "report_carrier_unknown": [
+          ["10-K", "13"],
+          ["40-F", "99"],
+          ["40-F", "99.*"]
+        ]
+      }
+    },
+    "allowed_sources_by_graph": {
+      "supply": {
+        "company_profile": [
+          "公司简介",
+          "公司簡介",
+          "公司基本情况",
+          "公司基本情況",
+          "公司概况",
+          "公司概況",
+          "Corporate Information",
+          "Company Profile"
+        ],
+        "shareholders": [
+          "主要股东",
+          "主要股東",
+          "前十名股东",
+          "前十名股東",
+          "股东情况",
+          "股東情況",
+          "实际控制人",
+          "Substantial Shareholders"
+        ],
+        "persons": [
+          "董监高",
+          "高级管理人员",
+          "高級管理人員",
+          "Directors' Interests"
+        ],
+        "major_customers_suppliers": [
+          "主要客户",
+          "主要客戶",
+          "前五名客户",
+          "前五名客戶",
+          "主要供应商",
+          "主要供應商",
+          "前五名供应商",
+          "前五名供應商",
+          "Major Customers",
+          "Major Suppliers",
+          "Customer Concentration"
+        ],
+        "subsidiaries": [
+          "在其他主体中的权益",
+          "在其他主體中的權益",
+          "於本公司的權益",
+          "合并范围",
+          "合併範圍",
+          "附属公司",
+          "附屬公司",
+          "子公司",
+          "Subsidiaries",
+          "Major Subsidiaries",
+          "Principal Subsidiaries",
+          "List of Subsidiaries"
+        ],
+        "related_party": [
+          "关联方",
+          "關聯方",
+          "关联交易",
+          "關聯交易",
+          "Related Party"
+        ],
+        "business_composition_and_volumes": [
+          "主营业务分产品",
+          "主營業務分產品",
+          "主营业务分行业",
+          "主營業務分行業",
+          "主营业务分地区",
+          "主營業務分地區"
+        ],
+        "sec_subsidiary_exhibits": [
+          ["10-K", "21"],
+          ["10-K", "21.1"],
+          ["20-F", "8"],
+          ["20-F", "8.1"]
+        ]
+      },
+      "capacity": {
+        "cip_detail": [
+          "在建工程情况",
+          "在建工程情況",
+          "重要在建工程",
+          "在建工程项目",
+          "在建工程項目",
+          "Construction in Progress"
+        ],
+        "physical_and_facilities": [
+          "产能",
+          "產能",
+          "产销量",
+          "產銷量",
+          "生产基地",
+          "生產基地",
+          "生产设施",
+          "生產設施",
+          "Production",
+          "Capacity",
+          "Manufacturing Facilities",
+          "Operating Statistics"
+        ],
+        "fundraising": [
+          "募集资金",
+          "募集資金",
+          "所得款项用途",
+          "所得款項用途"
+        ],
+        "disallowed_mineral_reserves": [
+          "Reserves"
+        ]
+      },
+      "oversea": {
+        "segment_or_disaggregation": [
+          "分部信息",
+          "分部报告",
+          "分部報告",
+          "業務分部",
+          "報告分部",
+          "分類報告",
+          "呈報分類",
+          "分部资料",
+          "分部資料",
+          "收入分解",
+          "收入分析",
+          "收入细分",
+          "收入細分",
+          "按類別劃分的收入",
+          "Revenue (continued)",
+          "收益(續)",
+          "Segment Information",
+          "Segment Reporting",
+          "Disaggregation of Revenue",
+          "Geographic Information"
+        ],
+        "mda_business_breakdown": [
+          "分产品",
+          "分產品",
+          "分地区",
+          "分地區",
+          "Revenue by Product",
+          "Revenue by Region",
+          "By Line of Business"
+        ],
+        "operating_kpi": [
+          "经营指标",
+          "經營指標",
+          "业务数据",
+          "業務數據",
+          "Operating Metrics",
+          "Key Performance Indicators"
+        ],
+        "major_customers_suppliers": [
+          "Major Customers",
+          "Major Suppliers",
+          "Customer Concentration"
+        ],
+        "temporary_exception_sections": [
+          "financial_performance"
+        ]
+      }
+    }
+  }
+}

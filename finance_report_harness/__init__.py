@@ -1,0 +1,1 @@
+"""Local financial report extraction."""

@@ -1,0 +1,18 @@
+# Only source code, the packaged lexicon and project metadata belong here.
+*
+!/.gitignore
+!/.env.example
+!/README.md
+!/pyproject.toml
+!/finance_report_harness/
+!/finance_report_harness/**/
+!/finance_report_harness/**/*.py
+!/finance_report_harness/source_extractor/contract_lexicon_v1.json
+.env
+.env.*
+!/.env.example
+__pycache__/
+.venv/
+build/
+dist/
+*.egg-info/
